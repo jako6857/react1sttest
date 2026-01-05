@@ -1,0 +1,45 @@
+.card {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 2rem;
+  border-radius: 12px;
+  background: #1a1a1a;
+  text-align: left;
+}
+
+h1{
+  text-align: center;
+}
+
+.card {
+  color: #ffffff;
+}
+
+.card h2 {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  font-size: 1.25rem;
+}
+
+.card h2:not(:first-child) {
+  margin-top: 2rem;
+}
+
+.card ul {
+  padding-left: 1.25rem;
+  margin: 0;
+}
+
+.card li {
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+}
+
+.card h2:first-of-type {
+  color: #4ade80; /* green */
+}
+
+.card h2:last-of-type {
+  color: #f87171; /* red */
+}
+
